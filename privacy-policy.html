@@ -6,7 +6,7 @@
     <title>Privacy Policy - Earthquake Tracker</title>
     <style>
         :root {
-            --primary: #673ab7;
+            --primary: #7DF9FF;
             --bg: #121212;
             --card-bg: #1e1e1e;
             --text: #ffffff;
@@ -101,9 +101,11 @@
         <h2>4. Permissions</h2>
         <p>The app may request the following device permissions:</p>
         <ul>
-            <li><code>ACCESS_FINE_LOCATION</code> / <code>ACCESS_COARSE_LOCATION</code>: Used strictly to calculate local earthquake distances when enabled.</li>
-            <li><code>POST_NOTIFICATIONS</code>: Used to display local emergency alerts for nearby seismic events (to be implemented in v2.3.0).</li>
-            <li><strong>WAKE_LOCK:</strong> Used to briefly wake the device from sleep mode so critical earthquake alerts are delivered reliably even when the app is closed or running in the background (to be implemented in v.2.3.0).</li>
+            <li><strong>INTERNET:</strong> Used to fetch real-time seismic data from the USGS global API and load interactive map overlays.</li>
+            <li><strong>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION:</strong> Used strictly on-device to place your Home Pin and calculate local earthquake distances when enabled.</li>
+            <li><strong>VIBRATE:</strong> Used to provide magnitude-scaled haptic feedback when inspecting seismic events.</li>
+            <li><strong>POST_NOTIFICATIONS:</strong> Used to display local emergency alerts for nearby seismic events (to be implemented in v2.3.0).</li>
+            <li><strong>WAKE_LOCK:</strong> Used to briefly wake the device from sleep mode so critical earthquake alerts are delivered reliably even when the app is closed or running in the background (to be implemented in v2.3.0).</li>
         </ul>
 
         <h2>5. Children's Privacy</h2>
